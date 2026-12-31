@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650">
+<rect width="800" height="650" fill="#d7d1c5"/><rect x="80" y="70" width="640" height="510" rx="12" fill="#ece7dd"/>
+<path d="M190 260h420v55H190z" fill="#5b402b" stroke="#b58a3b" stroke-width="7"/>
+<rect x="370" y="235" width="70" height="105" rx="8" fill="#d0a54e" stroke="#6d4c25" stroke-width="7"/>
+<path d="M230 365h170v75H230z" fill="#172b42" stroke="#b58a3b" stroke-width="7"/>
+<path d="M480 355l80 20-30 120-80-20z" fill="#182a40" stroke="#b58a3b" stroke-width="7"/>
+<text x="400" y="555" text-anchor="middle" font-family="Georgia" font-size="34" fill="#13243a">ACCESSORIES</text></svg>

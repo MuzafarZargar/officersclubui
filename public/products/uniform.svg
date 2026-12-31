@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650">
+<rect width="800" height="650" fill="#d7d1c5"/><rect x="80" y="70" width="640" height="510" rx="12" fill="#ece7dd"/>
+<path d="M285 150l-70 55 42 72 35-20v205h206V257l35 20 42-72-70-55-70 36h-80z" fill="#13243a" stroke="#b58a3b" stroke-width="6"/>
+<path d="M365 185h70v55h-70zM350 150l50 42 50-42" fill="none" stroke="#d7b467" stroke-width="5"/>
+<circle cx="400" cy="260" r="8" fill="#d7b467"/><circle cx="400" cy="300" r="8" fill="#d7b467"/><circle cx="400" cy="340" r="8" fill="#d7b467"/>
+<path d="M235 225l-40 80M565 225l40 80" stroke="#d7b467" stroke-width="7"/>
+<text x="400" y="555" text-anchor="middle" font-family="Georgia" font-size="34" fill="#13243a">OFFICER UNIFORM</text></svg>

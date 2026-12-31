@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650">
+<rect width="800" height="650" fill="#d7d1c5"/><rect x="80" y="70" width="640" height="510" rx="12" fill="#ece7dd"/>
+<path d="M290 155l-85 75 55 80 60-30v125h160V280l60 30 55-80-85-75-65 25h-90z" fill="#18395b" stroke="#b58a3b" stroke-width="6"/>
+<path d="M300 190h200M330 230h140" stroke="#d7b467" stroke-width="7"/>
+<circle cx="400" cy="300" r="38" fill="none" stroke="#d7b467" stroke-width="6"/>
+<text x="400" y="555" text-anchor="middle" font-family="Georgia" font-size="34" fill="#13243a">SPORTS WEAR</text></svg>

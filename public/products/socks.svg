@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650">
+<rect width="800" height="650" fill="#d7d1c5"/><rect x="80" y="70" width="640" height="510" rx="12" fill="#ece7dd"/>
+<path d="M285 150h105v260c0 55-45 95-105 95h-40v-80h40z" fill="#182b43" stroke="#b58a3b" stroke-width="6"/>
+<path d="M415 150h105v260c0 55-45 95-105 95h-40v-80h40z" fill="#0f2035" stroke="#b58a3b" stroke-width="6"/>
+<path d="M285 190h105M415 190h105" stroke="#d7b467" stroke-width="10"/>
+<text x="400" y="555" text-anchor="middle" font-family="Georgia" font-size="34" fill="#13243a">PREMIUM SOCKS</text></svg>

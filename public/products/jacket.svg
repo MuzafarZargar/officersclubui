@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650">
+<rect width="800" height="650" fill="#d7d1c5"/><rect x="80" y="70" width="640" height="510" rx="12" fill="#ece7dd"/>
+<path d="M300 140l-95 85 50 95 55-35v160h180V285l55 35 50-95-95-85-70 40h-70z" fill="#172b42" stroke="#b58a3b" stroke-width="7"/>
+<path d="M400 180v265M325 160l75 60 75-60" fill="none" stroke="#d7b467" stroke-width="6"/>
+<circle cx="400" cy="265" r="8" fill="#d7b467"/><circle cx="400" cy="310" r="8" fill="#d7b467"/><circle cx="400" cy="355" r="8" fill="#d7b467"/>
+<text x="400" y="555" text-anchor="middle" font-family="Georgia" font-size="34" fill="#13243a">JACKETS</text></svg>
